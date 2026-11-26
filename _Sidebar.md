@@ -3,29 +3,30 @@
 ## Using a session
 
 - [[Home]]
+- [[Hosting a Session]]
+- [[Joining a Session]]
 - [[Roles and Permissions]]
-- Hosting a Session _(planned)_
-- Joining a Session _(planned)_
 - [[Voting and Results]]
-- Session Summary and Export _(planned)_
+- [[Session Summary and Export]]
 - [[Troubleshooting]]
 
 ## How it works
 
 - [[Architecture Overview]]
 - [[Real-Time Protocol]]
-- Security Model _(planned)_
+- [[Security Model]]
 - [[Limits and Ceilings]]
 
 ## Running it
 
-- Deploy with Docker _(planned)_
-- Hosted Test Deployment _(planned)_
-- Operations Runbook _(planned)_
+- [[Deploy with Docker]]
+- [[Hosted Test Deployment]]
+- [[Operations Runbook]]
 
 ## Building it
 
-- Onboarding _(planned)_
-- Testing Strategy _(planned)_
-- Adding a Language _(planned)_
-- Decisions _(planned)_
+- [[Onboarding]]
+- [[Testing Strategy]]
+- [[Adding a Language]]
+- [[Decisions]]
+- [[Requirements Trace]]

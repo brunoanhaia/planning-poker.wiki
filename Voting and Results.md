@@ -40,8 +40,8 @@ switches the room to the next story.
 
 - Presets of 30, 60, 120 and 300 seconds, or any duration from 5 s to 1 h (default 60 s).
 - Everyone sees the countdown; only admins get the start/pause/reset controls.
-- Switching the active story resets the vote state, and the story switch resets the timer
-  countdown path — deleting the last story stops a running timer outright.
+- Switching the active story clears the in-flight votes and resets the timer; deleting the
+  last story clears the votes and stops a running timer.
 
 ## The statistics
 

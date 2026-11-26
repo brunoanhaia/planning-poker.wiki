@@ -9,19 +9,22 @@ The interface ships in English, Brazilian Portuguese and Spanish, works from 320
 
 ## Start here
 
-| I want to…                      | Read                                   |
-| ------------------------------- | -------------------------------------- |
-| Understand who can do what      | [[Roles and Permissions]]              |
-| Host a session                  | Hosting a Session _(planned)_          |
-| Join a session                  | Joining a Session _(planned)_          |
-| Vote, reveal, re-vote, accept   | [[Voting and Results]]                 |
-| Close a room and export results | Session Summary and Export _(planned)_ |
-| Fix something that went wrong   | [[Troubleshooting]]                    |
-| Understand the architecture     | [[Architecture Overview]]              |
-| Read the wire protocol          | [[Real-Time Protocol]]                 |
-| Know the limits                 | [[Limits and Ceilings]]                |
-| Deploy and operate it           | Deploy with Docker _(planned)_         |
-| Contribute                      | Onboarding _(planned)_                 |
+| I want to…                      | Read                                           |
+| ------------------------------- | ---------------------------------------------- |
+| Host a session                  | [[Hosting a Session]]                          |
+| Join a session                  | [[Joining a Session]]                          |
+| Understand who can do what      | [[Roles and Permissions]]                      |
+| Vote, reveal, re-vote, accept   | [[Voting and Results]]                         |
+| Close a room and export results | [[Session Summary and Export]]                 |
+| Fix something that went wrong   | [[Troubleshooting]]                            |
+| Understand the architecture     | [[Architecture Overview]]                      |
+| Read the wire protocol          | [[Real-Time Protocol]]                         |
+| Know the limits                 | [[Limits and Ceilings]]                        |
+| Deploy and operate it           | [[Deploy with Docker]], [[Operations Runbook]] |
+| Contribute                      | [[Onboarding]], [[Testing Strategy]]           |
+| Understand a past choice        | [[Decisions]]                                  |
+
+Every functional and non-functional requirement maps to a page: [[Requirements Trace]].
 
 ## How this wiki is maintained
 

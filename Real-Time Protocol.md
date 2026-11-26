@@ -37,31 +37,31 @@ index is answered as `INVALID_STORY_INDEX` before any permission check.
 
 ## Client → server
 
-| Type                    | Payload                                               | Who may send                         |
-| ----------------------- | ----------------------------------------------------- | ------------------------------------ |
-| `CREATE_ROOM`           | name, avatar?, color?, title?, deckType?, customDeck? | anyone, outside a room               |
-| `JOIN_ROOM`             | roomId, name, avatar?, color?, sessionToken?, userId? | anyone                               |
-| `VOTE`                  | vote                                                  | non-spectators                       |
-| `REVEAL_VOTES`          | —                                                     | admins                               |
-| `RESET_VOTES`           | —                                                     | admins                               |
-| `ADD_STORY`             | title, description?                                   | admins                               |
-| `BULK_ADD_STORIES`      | stories[]                                             | admins (sent in frame-sized batches) |
-| `SET_CURRENT_STORY`     | storyIndex                                            | admins                               |
-| `UPDATE_STORY_ESTIMATE` | storyId, estimate                                     | admins                               |
-| `DELETE_STORY`          | storyId                                               | admins                               |
-| `CHANGE_DECK`           | deckType, customDeck?                                 | admins                               |
-| `TOGGLE_SPECTATOR`      | —                                                     | anyone (self)                        |
-| `TOGGLE_USER_ROLE`      | targetUserId                                          | admins (other's voter/spectator)     |
-| `PROMOTE_COADMIN`       | targetUserId                                          | admins (promote or demote)           |
-| `TRANSFER_ADMIN`        | targetUserId                                          | **host only**                        |
-| `KICK_PARTICIPANT`      | targetUserId                                          | admins (never the host)              |
-| `UPDATE_ROOM_TITLE`     | title                                                 | admins                               |
-| `TOGGLE_LOCK_ROOM`      | —                                                     | admins                               |
-| `TOGGLE_AUTO_REVEAL`    | —                                                     | admins                               |
-| `START_TIMER`           | duration? (5–3600 s, default 60)                      | admins                               |
-| `PAUSE_TIMER`           | —                                                     | admins (also resumes)                |
-| `RESET_TIMER`           | —                                                     | admins                               |
-| `END_SESSION`           | —                                                     | admins                               |
+| Type                    | Payload                                                                   | Who may send                                      |
+| ----------------------- | ------------------------------------------------------------------------- | ------------------------------------------------- |
+| `CREATE_ROOM`           | name, avatar?, color?, title?, deckType?, customDeck?, previousRoomToken? | anyone — the token of the room being left ends it |
+| `JOIN_ROOM`             | roomId, name, avatar?, color?, sessionToken?, userId?, previousRoomToken? | anyone — the token rebinds the same participant   |
+| `VOTE`                  | vote                                                                      | non-spectators                                    |
+| `REVEAL_VOTES`          | —                                                                         | admins                                            |
+| `RESET_VOTES`           | —                                                                         | admins                                            |
+| `ADD_STORY`             | title, description?                                                       | admins                                            |
+| `BULK_ADD_STORIES`      | stories[]                                                                 | admins (sent in frame-sized batches)              |
+| `SET_CURRENT_STORY`     | storyIndex                                                                | admins                                            |
+| `UPDATE_STORY_ESTIMATE` | storyId, estimate                                                         | admins                                            |
+| `DELETE_STORY`          | storyId                                                                   | admins                                            |
+| `CHANGE_DECK`           | deckType, customDeck?                                                     | admins                                            |
+| `TOGGLE_SPECTATOR`      | —                                                                         | anyone (self)                                     |
+| `TOGGLE_USER_ROLE`      | targetUserId                                                              | admins (other's voter/spectator)                  |
+| `PROMOTE_COADMIN`       | targetUserId                                                              | admins (promote or demote)                        |
+| `TRANSFER_ADMIN`        | targetUserId                                                              | **host only**                                     |
+| `KICK_PARTICIPANT`      | targetUserId                                                              | admins (never the host)                           |
+| `UPDATE_ROOM_TITLE`     | title                                                                     | admins                                            |
+| `TOGGLE_LOCK_ROOM`      | —                                                                         | admins                                            |
+| `TOGGLE_AUTO_REVEAL`    | —                                                                         | admins                                            |
+| `START_TIMER`           | duration? (5–3600 s, default 60)                                          | admins                                            |
+| `PAUSE_TIMER`           | —                                                                         | admins (also resumes)                             |
+| `RESET_TIMER`           | —                                                                         | admins                                            |
+| `END_SESSION`           | —                                                                         | admins                                            |
 
 ## Server → client
 
