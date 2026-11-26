@@ -14,10 +14,12 @@ The interface ships in English, Brazilian Portuguese and Spanish, works from 320
 | Understand who can do what      | [[Roles and Permissions]]              |
 | Host a session                  | Hosting a Session _(planned)_          |
 | Join a session                  | Joining a Session _(planned)_          |
-| Vote, reveal, re-vote, accept   | Voting and Results _(planned)_         |
+| Vote, reveal, re-vote, accept   | [[Voting and Results]]                 |
 | Close a room and export results | Session Summary and Export _(planned)_ |
-| Fix something that went wrong   | Troubleshooting _(planned)_            |
-| Understand the architecture     | Architecture Overview _(planned)_      |
+| Fix something that went wrong   | [[Troubleshooting]]                    |
+| Understand the architecture     | [[Architecture Overview]]              |
+| Read the wire protocol          | [[Real-Time Protocol]]                 |
+| Know the limits                 | [[Limits and Ceilings]]                |
 | Deploy and operate it           | Deploy with Docker _(planned)_         |
 | Contribute                      | Onboarding _(planned)_                 |
 

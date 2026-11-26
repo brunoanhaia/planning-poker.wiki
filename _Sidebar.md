@@ -6,16 +6,16 @@
 - [[Roles and Permissions]]
 - Hosting a Session _(planned)_
 - Joining a Session _(planned)_
-- Voting and Results _(planned)_
+- [[Voting and Results]]
 - Session Summary and Export _(planned)_
-- Troubleshooting _(planned)_
+- [[Troubleshooting]]
 
 ## How it works
 
-- Architecture Overview _(planned)_
-- Real-Time Protocol _(planned)_
+- [[Architecture Overview]]
+- [[Real-Time Protocol]]
 - Security Model _(planned)_
-- Limits and Ceilings _(planned)_
+- [[Limits and Ceilings]]
 
 ## Running it
 
